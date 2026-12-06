@@ -1,0 +1,338 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #FCE4EC;
+    color: #75445A;
+    line-height: 1.8;
+}
+header {
+    background-color: #E98BAF;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid #C04475;
+}
+header h1 {
+    color: white;
+    font-size: 25px;
+}
+nav {
+    display: flex;
+    gap: 25px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+nav a:hover {
+    color: #8E3158;
+}
+/* HERO SECTION */
+.hero {
+    min-height: 450px;
+    padding: 70px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row-reverse;
+    gap: 40px;
+}
+.hero h2 {
+    font-size: 38px;
+    color: #C04475;
+    margin-bottom: 10px;
+}
+.hero p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+.hero img {
+    width: 260px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 8px solid white;
+    box-shadow: 8px 8px 0 #E98BAF;
+}
+.section {
+    padding: 50px 8%;
+}
+.section h2 {
+    display: inline-block;
+    background-color: white;
+    color: #C04475;
+    padding: 10px 25px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 5px 5px 0 #E98BAF;
+    font-size: 25px;
+}
+/* ABOUT */
+#about p {
+    background-color: white;
+    padding: 30px;
+    border-left: 6px solid #E98BAF;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px #e9a3bd;
+}
+/* SKILL */
+.skill-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 5px 5px 0 #E98BAF;
+    overflow-x: auto;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th {
+    background-color: #E98BAF;
+    color: white;
+    padding: 15px;
+}
+td {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #F3B7CD;
+}
+tr:hover {
+    background-color: #FCE4EC;
+}
+/* PROJECT */
+.project-container {
+    display: flex;
+    gap: 25px;
+}
+.project-card {
+    flex: 1;
+    background-color: white;
+    padding: 25px;
+    border: 2px solid #F3A1BF;
+    border-radius: 15px;
+    box-shadow: 5px 6px 0 #E98BAF;
+    transition: 0.3s;
+}
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 5px 10px 15px #e9a3bd;
+}
+.project-card h3 {
+    color: #C04475;
+    margin-bottom: 15px;
+}
+.project-card p {
+    color: #75445A;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+.project-card a {
+    display: inline-block;
+    background-color: #E98BAF;
+    color: white;
+    padding: 9px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.project-card a:hover {
+    background-color: #C04475;
+}
+#contact form {
+    background-color: white;
+    padding: 30px;
+    border: 2px solid #F3A1BF;
+    border-radius: 12px;
+    box-shadow: 5px 6px 0 #E98BAF;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+form label {
+    font-weight: 600;
+    color: #C04475;
+}
+form input,
+form textarea {
+    padding: 13px;
+    border: 1px solid #E9A3BD;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 14px;
+}
+form textarea {
+    min-height: 130px;
+}
+form button {
+    width: fit-content;
+    padding: 12px 30px;
+    background-color: #E98BAF;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+form button:hover {
+    background-color: #C04475;
+}
+/* FOOTER */
+footer {
+    background-color: #E98BAF;
+    border-top: 4px solid #C04475;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 50px 6%;
+    }
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .hero img {
+        width: 200px;
+        height: 230px;
+    }
+    .section {
+        padding: 35px 6%;
+    }
+    .project-container {
+        flex-direction: column;
+    }
+    .project-card {
+        width: 100%;
+    }
+    .section h2 {
+        font-size: 21px;
+    }
+}
+#darkModeButton {
+    background-color: white;
+    color: #C04475;
+    border: 2px solid #C04475;
+    padding: 10px 16px;
+    border-radius: 20px;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#darkModeButton:hover {
+    background-color: #C04475;
+    color: white;
+}
+#confirmationMessage {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #F8BBD0;
+    color: #8E3158;
+    border-left: 5px solid #C04475;
+    border-radius: 8px;
+    font-weight: 600;
+}
+body.dark-mode {
+    background-color: #211820;
+    color: #FCE4EC;
+}
+body.dark-mode header,
+body.dark-mode footer {
+    background-color: #30202B;
+    border-color: #E98BAF;
+}
+body.dark-mode header h1,
+body.dark-mode .hero h2,
+body.dark-mode .section h2 {
+    color: #F8A5C2;
+}
+body.dark-mode nav a {
+    color: #FCE4EC;
+}
+body.dark-mode nav a:hover {
+    color: #F8A5C2;
+}
+body.dark-mode #about p,
+body.dark-mode .skill-card,
+body.dark-mode .project-card,
+body.dark-mode #contact form {
+    background-color: #382934;
+    color: #FCE4EC;
+    border-color: #E98BAF;
+}
+body.dark-mode .project-card h3 {
+    color: #F8A5C2;
+}
+body.dark-mode .project-card p {
+    color: #FCE4EC;
+}
+body.dark-mode th {
+    background-color: #C04475;
+    color: white;
+}
+body.dark-mode td {
+    color: #FCE4EC;
+    border-color: #80536A;
+}
+body.dark-mode tr:hover {
+    background-color: #493442;
+}
+body.dark-mode form label {
+    color: #F8A5C2;
+}
+body.dark-mode form input,
+body.dark-mode form textarea {
+    background-color: #211820;
+    color: white;
+    border-color: #80536A;
+}
+body.dark-mode #darkModeButton {
+    background-color: #C04475;
+    color: white;
+    border-color: #F8A5C2;
+}
+body.dark-mode #darkModeButton:hover {
+    background-color: #F8A5C2;
+    color: #30202B;
+}
+body.dark-mode #confirmationMessage {
+    background-color: #493442;
+    color: #FCE4EC;
+    border-color: #F8A5C2;
+}
+
+@media (max-width: 768px) {
+    #darkModeButton {
+        margin-top: 10px;
+    }
+}
